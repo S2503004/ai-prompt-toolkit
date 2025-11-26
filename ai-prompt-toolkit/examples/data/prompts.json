@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "prompt": "Write a professional email asking for a project update with context and deadline."
+  },
+  {
+    "id": 2,
+    "prompt": "Summarize the following research paper in 3 bullets: ..."
+  },
+  {
+    "id": 3,
+    "prompt": "Translate to French: Hello, how are you?"
+  }
+]

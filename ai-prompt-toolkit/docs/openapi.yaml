@@ -1,0 +1,31 @@
+openapi: "3.0.0"
+info:
+  title: AI Prompt Toolkit API
+  version: "0.1.0"
+paths:
+  /v1/prompt/eval:
+    post:
+      summary: Evaluate a prompt
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                prompt:
+                  type: string
+                metadata:
+                  type: object
+      responses:
+        '200':
+          description: Evaluation result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  score:
+                    type: number
+                  tokens:
+                    type: integer
